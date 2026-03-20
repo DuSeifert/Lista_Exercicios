@@ -11,8 +11,8 @@ export default function TabLayout() {
 
   return (
     <>
-      <Text>Olha só eu sou o exercício 1</Text>
-
+      <Text>Olha só eu sou o exercício 2</Text>
+      <Text>Segundo texto</Text>
 
 
 
