@@ -1,20 +1,22 @@
 import React from "react";
 
-import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
+import { Image, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
 export default function Primeira() {
   return (
     <>
       <View style={styles.container}>
-        <View style={styles.navTop}>
+        {/*<View style={styles.navTop}>
           <TouchableOpacity style={styles.botaoTop}>
             <Text>Skip</Text>
           </TouchableOpacity>
         </View>
+        */}
+        <View style={styles.imagem}>
+          <Image source={require('./assets/image.png')} />
+        </View>
 
-        <View style={styles.imagem}></View>
-
-        {/*<View style ={styles.paragrafo}>
+        <View style ={styles.paragrafo}>
 
         </View>
 
@@ -31,7 +33,7 @@ export default function Primeira() {
                 <Text>Next</Text>
             </TouchableOpacity>
         </View>
-*/}
+
       </View>
     </>
   );
@@ -46,10 +48,15 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     justifyContent: "flex-end",
     backgroundColor: "white",
+    padding: 10
   },
   botaoTop: {
     borderWidth: 1,
     borderColor: "red",
+    padding: 10,
+    alignItems: 'center',
+    justifyContent:'center',
+    backgroundColor: "red"
   },
   imagem: {
     flex: 3,
